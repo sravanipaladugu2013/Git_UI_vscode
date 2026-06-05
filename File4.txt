@@ -1,0 +1,2 @@
+This is file 4 in Git UI
+This is updated file
